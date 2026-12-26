@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viking Burguer — Edição de Inverno &amp; Natal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="snow-layer" aria-hidden="true"></div>
+
+    <div class="top-alert">
+        EDIÇÃO DE NATAL VIKING: Defumados na lenha de pinho, molho de cerveja escura e entrega quente na neve.
+    </div>
+
+    <header>
+        <a href="#inicio" class="logo" aria-label="Viking Burguer">
+            <img src="./VikingBurguer.png" alt="Viking Burguer" class="logo-img">
+        </a>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#contato" class="nav-cta">Pedir Agora</a>
+        </nav>
+    </header>
+
+    <!-- HERO COM SETAS -->
+    <section class="hero-carousel" id="inicio" aria-label="Destaques Viking Burguer">
+        <button class="carousel-btn prev" type="button" aria-label="Produto anterior">&#8249;</button>
+        <button class="carousel-btn next" type="button" aria-label="Próximo produto">&#8250;</button>
+
+        <div class="hero-slides">
+            <article class="hero-slide slide-ember">
+                <div class="hero-content">
+                    <span class="tag">Especial de Natal</span>
+                    <h1>Viking<span>Yule Burger</span></h1>
+                    <p>Blend bovino 200g selado na chapa, bacon defumado em madeira, geleia de frutas vermelhas e queijo curado.</p>
+                    <div class="buttons">
+                        <a href="#contato" class="btn primary-btn" data-pedido="Viking Yule Burger (R$ 39,90)">Pedir Edição</a>
+                        <a href="#cardapio" class="btn secondary-btn">Ver Cardápio</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80" alt="Viking Yule Burger na tábua">
+                    <div class="price-pill">R$ 39,90</div>
+                </div>
+            </article>
+
+            <article class="hero-slide slide-pine">
+                <div class="hero-content">
+                    <span class="tag">Fogo &amp; Pinho</span>
+                    <h1>Valhalla<span>Duplo Brasa</span></h1>
+                    <p>Dois hambúrgueres altos com crosta de pimenta-do-reino, cebola caramelizada no vinho e maionese de alho assado.</p>
+                    <div class="buttons">
+                        <a href="#contato" class="btn primary-btn" data-pedido="Valhalla Duplo Brasa (R$ 44,90)">Reservar Combo</a>
+                        <a href="#galeria" class="btn secondary-btn">Ver Fotos</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80" alt="Valhalla Duplo Brasa">
+                    <div class="price-pill">R$ 44,90</div>
+                </div>
+            </article>
+
+            <article class="hero-slide slide-yule">
+                <div class="hero-content">
+                    <span class="tag">Banquete de Fim de Ano</span>
+                    <h1>Mesa<span>Do Clã</span></h1>
+                    <p>4 burgers artesanais, batatas rústicas com alecrim, costelinha glaceada e molhos da casa para reunir a família.</p>
+                    <div class="buttons">
+                        <a href="#contato" class="btn primary-btn" data-pedido="Mesa Do Clã (R$ 139,90)">Pedir Banquete</a>
+                        <a href="#cardapio" class="btn secondary-btn">Explorar Mais</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=1200&q=80" alt="Banquete Viking Burguer com batatas">
+                    <div class="price-pill">R$ 139,90</div>
+                </div>
+            </article>
+        </div>
+
+        <div class="carousel-dots" role="tablist" aria-label="Selecionar destaque">
+            <button class="carousel-dot active" type="button" aria-label="Slide 1"></button>
+            <button class="carousel-dot" type="button" aria-label="Slide 2"></button>
+            <button class="carousel-dot" type="button" aria-label="Slide 3"></button>
+        </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section id="cardapio">
+        <div class="section-title">
+            <span>Salão de Inverno</span>
+            <h2>Combos Viking Burguer</h2>
+        </div>
+
+        <div class="cards">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=900&q=80" alt="Odin Smash">
+                <div class="card-body">
+                    <h3>Odin Smash</h3>
+                    <p>Dois discos prensados, cheddar inglês, picles artesanal e redução de especiarias.</p>
+                    <div class="card-footer">
+                        <span class="price">R$ 32,90</span>
+                        <a href="#contato" class="mini-btn" data-pedido="Odin Smash (R$ 32,90)">Pedir</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=80" alt="Batata Nórdica">
+                <div class="card-body">
+                    <h3>Batata Nórdica</h3>
+                    <p>Corte rústico com manteiga de ervas, parmesão ralado e creme de queijo quente.</p>
+                    <div class="card-footer">
+                        <span class="price">R$ 22,90</span>
+                        <a href="#contato" class="mini-btn" data-pedido="Batata Nórdica (R$ 22,90)">Pedir</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=900&q=80" alt="Ragnar Bacon">
+                <div class="card-body">
+                    <h3>Ragnar Bacon</h3>
+                    <p>Fatias grossas de bacon defumado, provolone maçaricado e pão brioche tostado.</p>
+                    <div class="card-footer">
+                        <span class="price">R$ 37,90</span>
+                        <a href="#contato" class="mini-btn" data-pedido="Ragnar Bacon (R$ 37,90)">Pedir</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+        <div class="section-title">
+            <span>Tradição &amp; Fogo</span>
+            <h2>Feito na madeira</h2>
+        </div>
+
+        <div class="sobre">
+            <div class="sobre-text">
+                <h3>O calor do inverno na chapa</h3>
+                <p>
+                    No Viking Burguer, cada montagem une carnes marmorizadas, defumação sutil e receitas sazonais de Natal
+                    para entregar presença de marca premium no portfólio.
+                </p>
+            </div>
+
+            <div class="sobre-image">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80" alt="Ambiente rústico de hamburgueria">
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria">
+        <div class="section-title">
+            <span>Galeria</span>
+            <h2>Direto do fogo</h2>
+        </div>
+
+        <div class="galeria-grid">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Burger artesanal 1">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Burger artesanal 2">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80" alt="Acompanhamento de inverno">
+            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=800&q=80" alt="Combo completo na mesa">
+        </div>
+    </section>
+
+    <!-- VÍDEO -->
+    <section class="video-section">
+        <div class="section-title">
+            <span>Bastidores</span>
+            <h2>Reel de Natal</h2>
+        </div>
+
+        <div class="video-box">
+            <iframe
+                src=""
+                title="Vídeo de apresentação Viking Burguer"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <!-- CONTATO / PEDIR AGORA -->
+    <section id="contato">
+        <div class="section-title">
+            <span>Encomendas</span>
+            <h2>Pedir Agora</h2>
+        </div>
+
+        <div class="contato-box">
+            <p id="item-selecionado"><strong>Item selecionado:</strong> Combo da Casa — Viking Burguer</p>
+         <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viking Burguer — Edição de Inverno &amp; Natal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="snow-layer" aria-hidden="true"></div>
+
+    <div class="top-alert">
+        EDIÇÃO DE NATAL VIKING: Defumados na lenha de pinho, molho de cerveja escura e entrega quente na neve.
+    </div>
+
+    <header>
+        <a href="#inicio" class="logo" aria-label="Viking Burguer">
+            <img src="./VikingBurguer.png" alt="Viking Burguer" class="logo-img">
+        </a>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#contato" class="nav-cta">Pedir Agora</a>
+        </nav>
+    </header>
+
+    <!-- HERO COM SETAS -->
+    <section class="hero-carousel" id="inicio" aria-label="Destaques Viking Burguer">
+        <button class="carousel-btn prev" type="button" aria-label="Produto anterior">&#8249;</button>
+        <button class="carousel-btn next" type="button" aria-label="Próximo produto">&#8250;</button>
+
+        <div class="hero-slides">
+            <article class="hero-slide slide-ember">
+                <div class="hero-content">
+                    <span class="tag">Especial de Natal</span>
+                    <h1>Viking<span>Yule Burger</span></h1>
+                    <p>Blend bovino 200g selado na chapa, bacon defumado em madeira, geleia de frutas vermelhas e queijo curado.</p>
+                    <div class="buttons">
+                        <a href="#contato" class="btn primary-btn" data-pedido="Viking Yule Burger (R$ 39,90)">Pedir Edição</a>
+                        <a href="#cardapio" class="btn secondary-btn">Ver Cardápio</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80" alt="Viking Yule Burger na tábua">
+                    <div class="price-pill">R$ 39,90</div>
+                </div>
+            </article>
+
+            <article class="hero-slide slide-pine">
+                <div class="hero-content">
+                    <span class="tag">Fogo &amp; Pinho</span>
+                    <h1>Valhalla<span>Duplo Brasa</span></h1>
+                    <p>Dois hambúrgueres altos com crosta de pimenta-do-reino, cebola caramelizada no vinho e maionese de alho assado.</p>
+                    <div class="buttons">
+                        <a href="#contato" class="btn primary-btn" data-pedido="Valhalla Duplo Brasa (R$ 44,90)">Reservar Combo</a>
+                        <a href="#galeria" class="btn secondary-btn">Ver Fotos</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80" alt="Valhalla Duplo Brasa">
+                    <div class="price-pill">R$ 44,90</div>
+                </div>
+            </article>
+
+            <article class="hero-slide slide-yule">
+                <div class="hero-content">
+                    <span class="tag">Banquete de Fim de Ano</span>
+                    <h1>Mesa<span>Do Clã</span></h1>
+                    <p>4 burgers artesanais, batatas rústicas com alecrim, costelinha glaceada e molhos da casa para reunir a família.</p>
+                    <div class="buttons">
+                        <a href="#contato" class="btn primary-btn" data-pedido="Mesa Do Clã (R$ 139,90)">Pedir Banquete</a>
+                        <a href="#cardapio" class="btn secondary-btn">Explorar Mais</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=1200&q=80" alt="Banquete Viking Burguer com batatas">
+                    <div class="price-pill">R$ 139,90</div>
+                </div>
+            </article>
+        </div>
+
+        <div class="carousel-dots" role="tablist" aria-label="Selecionar destaque">
+            <button class="carousel-dot active" type="button" aria-label="Slide 1"></button>
+            <button class="carousel-dot" type="button" aria-label="Slide 2"></button>
+            <button class="carousel-dot" type="button" aria-label="Slide 3"></button>
+        </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section id="cardapio">
+        <div class="section-title">
+            <span>Salão de Inverno</span>
+            <h2>Combos Viking Burguer</h2>
+        </div>
+
+        <div class="cards">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=900&q=80" alt="Odin Smash">
+                <div class="card-body">
+                    <h3>Odin Smash</h3>
+                    <p>Dois discos prensados, cheddar inglês, picles artesanal e redução de especiarias.</p>
+                    <div class="card-footer">
+                        <span class="price">R$ 32,90</span>
+                        <a href="#contato" class="mini-btn" data-pedido="Odin Smash (R$ 32,90)">Pedir</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=80" alt="Batata Nórdica">
+                <div class="card-body">
+                    <h3>Batata Nórdica</h3>
+                    <p>Corte rústico com manteiga de ervas, parmesão ralado e creme de queijo quente.</p>
+                    <div class="card-footer">
+                        <span class="price">R$ 22,90</span>
+                        <a href="#contato" class="mini-btn" data-pedido="Batata Nórdica (R$ 22,90)">Pedir</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=900&q=80" alt="Ragnar Bacon">
+                <div class="card-body">
+                    <h3>Ragnar Bacon</h3>
+                    <p>Fatias grossas de bacon defumado, provolone maçaricado e pão brioche tostado.</p>
+                    <div class="card-footer">
+                        <span class="price">R$ 37,90</span>
+                        <a href="#contato" class="mini-btn" data-pedido="Ragnar Bacon (R$ 37,90)">Pedir</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+        <div class="section-title">
+            <span>Tradição &amp; Fogo</span>
+            <h2>Feito na madeira</h2>
+        </div>
+
+        <div class="sobre">
+            <div class="sobre-text">
+                <h3>O calor do inverno na chapa</h3>
+                <p>
+                    No Viking Burguer, cada montagem une carnes marmorizadas, defumação sutil e receitas sazonais de Natal
+                    para entregar presença de marca premium no portfólio.
+                </p>
+            </div>
+
+            <div class="sobre-image">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80" alt="Ambiente rústico de hamburgueria">
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria">
+        <div class="section-title">
+            <span>Galeria</span>
+            <h2>Direto do fogo</h2>
+        </div>
+
+        <div class="galeria-grid">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Burger artesanal 1">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Burger artesanal 2">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80" alt="Acompanhamento de inverno">
+            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=800&q=80" alt="Combo completo na mesa">
+        </div>
+    </section>
+
+    <!-- VÍDEO -->
+    <section class="video-section">
+        <div class="section-title">
+            <span>Bastidores</span>
+            <h2>Reel de Natal</h2>
+        </div>
+
+        <div class="video-box">
+            <iframe
+                src=""
+                title="Vídeo de apresentação Viking Burguer"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <!-- CONTATO / PEDIR AGORA -->
+    <section id="contato">
+        <div class="section-title">
+            <span>Encomendas</span>
+            <h2>Pedir Agora</h2>
+        </div>
+
+        <div class="contato-box">
+            <p id="item-selecionado"><strong>Item selecionado:</strong> Combo da Casa — Viking Burguer</p>
+            <p><strong>Telefone:</strong> (11) 99999-9999</p>
+            <p><strong>E-mail:</strong> contato@vikingburguer.com.br</p>
+            <p><strong>Endereço:</strong> Rua dos Pinheiros, 410 — Centro</p>
+            <a id="whatsapp-link" href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn primary-btn">
+                Chamar no WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Viking Burguer — Landing Page de Portfólio (Edição de Natal).
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>   <p><strong>Telefone:</strong> (11) 99999-9999</p>
+            <p><strong>E-mail:</strong> contato@vikingburguer.com.br</p>
+            <p><strong>Endereço:</strong> Rua dos Pinheiros, 410 — Centro</p>
+            <a id="whatsapp-link" href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn primary-btn">
+                Chamar no WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Viking Burguer — Landing Page de Portfólio (Edição de Natal).
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
